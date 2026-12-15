@@ -22,8 +22,14 @@ Docente: Ing. Victor Joel Pinargote Bravo, M.Sc. · vpinargote@espam.edu.ec
 | 3 | 1.3 | Preprocesamiento e ingeniería de características | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad1/cap03_preprocesamiento.ipynb) |
 | 4 | 1.4 | Métricas, división de datos y validación cruzada | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad1/cap04_metricas_validacion.ipynb) |
 
-### Unidad II. Algoritmos de aprendizaje supervisado *(en preparación)*
-Modelos lineales y optimización · Regularización y clasificación · SVM y árboles de decisión · Ensambles y comparación de modelos.
+### Unidad II. Algoritmos de aprendizaje supervisado
+
+| Cap. | Sesión | Tema | Notebook |
+|---|---|---|---|
+| 5 | 2.1 | Modelos lineales y fundamentos de optimización | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad2/cap05_modelos_lineales_optimizacion.ipynb) |
+| 6 | 2.2 | Regularización y algoritmos de clasificación | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad2/cap06_regularizacion_clasificacion.ipynb) |
+| 7 | 2.3 | Máquinas de soporte vectorial y árboles de decisión | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad2/cap07_svm_arboles.ipynb) |
+| 8 | 2.4 | Ensambles y comparación de modelos | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad2/cap08_ensambles_comparacion.ipynb) |
 
 ### Unidad III. Aprendizaje no supervisado y reducción de dimensionalidad *(en preparación)*
 K-means · Otros métodos de clustering · Reducción de dimensionalidad · Integración y evaluación.
