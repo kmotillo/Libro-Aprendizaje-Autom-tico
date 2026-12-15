@@ -1,0 +1,44 @@
+# Aprendizaje Automático: fundamentos y práctica con Python
+
+Notebooks de prácticas guiadas **resueltas** del libro de la asignatura **Aprendizaje Automático (CC-0604)**, sexto nivel de la carrera de Computación de la **ESPAM MFL**.
+
+Docente: Ing. Victor Joel Pinargote Bravo, M.Sc. · vpinargote@espam.edu.ec
+
+## Cómo usar los notebooks
+
+1. Lea el capítulo correspondiente del libro.
+2. Pulse el botón **Open in Colab** del notebook. No necesita instalar nada.
+3. En Colab: *Archivo → Guardar una copia en Drive* para trabajar sobre su propia copia.
+4. Ejecute las celdas en orden. Al final de cada notebook están los **ejercicios propuestos** y, después, sus **soluciones**.
+
+## Contenido
+
+### Unidad I. Fundamentos y análisis exploratorio de datos
+
+| Cap. | Sesión | Tema | Notebook |
+|---|---|---|---|
+| 1 | 1.1 | Conceptos, terminología y ciclo de vida de un proyecto de ML (CRISP-DM) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad1/cap01_conceptos_ciclo_ml.ipynb) |
+| 2 | 1.2 | Adquisición y análisis exploratorio de datos (EDA) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad1/cap02_eda.ipynb) |
+| 3 | 1.3 | Preprocesamiento e ingeniería de características | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad1/cap03_preprocesamiento.ipynb) |
+| 4 | 1.4 | Métricas, división de datos y validación cruzada | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad1/cap04_metricas_validacion.ipynb) |
+
+### Unidad II. Algoritmos de aprendizaje supervisado *(en preparación)*
+Modelos lineales y optimización · Regularización y clasificación · SVM y árboles de decisión · Ensambles y comparación de modelos.
+
+### Unidad III. Aprendizaje no supervisado y reducción de dimensionalidad *(en preparación)*
+K-means · Otros métodos de clustering · Reducción de dimensionalidad · Integración y evaluación.
+
+### Unidad IV. Aprendizaje por refuerzo, sistemas de recomendación y ética *(en preparación)*
+Fundamentos de aprendizaje por refuerzo · Q-Learning · Sistemas de recomendación, despliegue y ética.
+
+## Datos
+
+- **Conjuntos clásicos** incluidos en scikit-learn: Iris, Wine, Breast Cancer.
+- **Conjuntos sintéticos de contexto agropecuario de Manabí** (fincas cacaoteras): se generan dentro de cada notebook con la función `generar_fincas()` y semilla fija, por lo que no requieren descargas y dan siempre los mismos resultados. Son **simulados con fines didácticos** y no representan fincas reales.
+
+## Ejecución local (opcional)
+
+```bash
+pip install -r requirements.txt
+jupyter lab
+```
