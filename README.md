@@ -40,13 +40,19 @@ Docente: Ing. Victor Joel Pinargote Bravo, M.Sc. · vpinargote@espam.edu.ec
 | 11 | 3.3 | Reducción de dimensionalidad | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad3/cap11_reduccion_dimensionalidad.ipynb) |
 | 12 | 3.4 | Evaluación, detección de anomalías y aprendizaje semisupervisado | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad3/cap12_evaluacion_anomalias.ipynb) |
 
-### Unidad IV. Aprendizaje por refuerzo, sistemas de recomendación y ética *(en preparación)*
-Fundamentos de aprendizaje por refuerzo · Q-Learning · Sistemas de recomendación, despliegue y ética.
+### Unidad IV. Aprendizaje por refuerzo, sistemas de recomendación y ética
+
+| Cap. | Sesión | Tema | Notebook |
+|---|---|---|---|
+| 13 | 4.1 | Fundamentos del aprendizaje por refuerzo | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad4/cap13_fundamentos_refuerzo.ipynb) |
+| 14 | 4.2 | Q-Learning | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad4/cap14_q_learning.ipynb) |
+| 15 | 4.3 | Sistemas de recomendación | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad4/cap15a_recomendacion.ipynb) |
+| 15 | 4.3 | Despliegue, interpretabilidad y ética | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad4/cap15b_despliegue_etica.ipynb) |
 
 ## Datos
 
-- **Conjuntos clásicos** incluidos en scikit-learn: Iris, Wine, Breast Cancer.
-- **Conjuntos sintéticos de contexto agropecuario de Manabí** (fincas cacaoteras): se generan dentro de cada notebook con la función `generar_fincas()` y semilla fija, por lo que no requieren descargas y dan siempre los mismos resultados. Son **simulados con fines didácticos** y no representan fincas reales.
+- **Conjuntos clásicos** incluidos en scikit-learn: Iris, Wine, Breast Cancer, Diabetes y Digits.
+- **Conjuntos sintéticos de contexto agropecuario de Manabí** (fincas cacaoteras): se generan dentro de cada notebook con la función `generar_fincas()` y semilla fija, por lo que no requieren descargas y dan siempre los mismos resultados. Son **simulados con fines didácticos** y no representan fincas reales. Lo mismo ocurre con los demás datos de contexto agropecuario (bovinos, sensores de galpón, almacén de insumos, créditos agrícolas).
 
 ## Ejecución local (opcional)
 
