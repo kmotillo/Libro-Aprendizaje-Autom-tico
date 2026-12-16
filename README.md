@@ -31,8 +31,14 @@ Docente: Ing. Victor Joel Pinargote Bravo, M.Sc. · vpinargote@espam.edu.ec
 | 7 | 2.3 | Máquinas de soporte vectorial y árboles de decisión | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad2/cap07_svm_arboles.ipynb) |
 | 8 | 2.4 | Ensambles y comparación de modelos | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad2/cap08_ensambles_comparacion.ipynb) |
 
-### Unidad III. Aprendizaje no supervisado y reducción de dimensionalidad *(en preparación)*
-K-means · Otros métodos de clustering · Reducción de dimensionalidad · Integración y evaluación.
+### Unidad III. Aprendizaje no supervisado y reducción de dimensionalidad
+
+| Cap. | Sesión | Tema | Notebook |
+|---|---|---|---|
+| 9 | 3.1 | Fundamentos del agrupamiento y K-means | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad3/cap09_kmeans.ipynb) |
+| 10 | 3.2 | Otros métodos de agrupamiento | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad3/cap10_otros_clustering.ipynb) |
+| 11 | 3.3 | Reducción de dimensionalidad | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad3/cap11_reduccion_dimensionalidad.ipynb) |
+| 12 | 3.4 | Evaluación, detección de anomalías y aprendizaje semisupervisado | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kmotillo/Libro-Aprendizaje-Autom-tico/blob/main/unidad3/cap12_evaluacion_anomalias.ipynb) |
 
 ### Unidad IV. Aprendizaje por refuerzo, sistemas de recomendación y ética *(en preparación)*
 Fundamentos de aprendizaje por refuerzo · Q-Learning · Sistemas de recomendación, despliegue y ética.
